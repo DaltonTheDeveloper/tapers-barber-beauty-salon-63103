@@ -1,0 +1,19 @@
+{
+  "name": "Tapers Barber & Beauty Salon",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Tapers Barber & Beauty Salon. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "+13145342600",
+  "address": "2904 Market Street, Saint Louis, MO, 63103",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63103",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#62b2ef",
+    "accent": "#58d15c"
+  },
+  "recommended_domain": "tapersbarberbeautysalon.us",
+  "template": "bold"
+}
